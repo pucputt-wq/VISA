@@ -1,0 +1,5 @@
+batchID=12345,transactionType=authorization,recordCount=2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+merchantReferenceCode*,purchaseTotals_currency*,purchaseTotals_grandTotalAmount*,billTo_firstName*,billTo_lastName*,billTo_customerID,billTo_email*,billTo_street1*,billTo_street2,billTo_city*,billTo_state*,billTo_country*,billTo_postalCode*,card_accountNumber*,billTo_phoneNumber,card_expirationMonth*,card_expirationYear*,card_cardType*,card_cvIndicator,card_cvNumber,ccAuthService_commerceIndicator,comments,merchantDefinedData_field1,merchantDefinedData_field2,merchantDefinedData_field3,merchantDefinedData_field4,shipTo_firstName,shipTo_lastName,shipTo_street1,shipTo_street2,shipTo_city,shipTo_state,shipTo_country,shipTo_postalCode
+auputt_1757136195,THB,150,au,chai,auchai,auchai@hotmail.com,jarun,jarun,bangkoknoi,bangkok,Thailand,10700,4.11111E+15,985525525,7,26,Visa,,,,,,,,,,,,,,,,
+auputt_1757136195,THB,200,aom,chai,aomchai,aomchai@hotmail.com,jarun,jarun,bangkoknoi,bangkok,Thailand,10700,4.11111E+15,985525526,7,26,Visa,,,,,,,,,,,,,,,,
